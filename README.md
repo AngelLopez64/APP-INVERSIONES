@@ -48,7 +48,7 @@ El 29/12/2026 se analizó este instalador con Microsoft Defender (firmas 1.469.2
 Scanning Inversiones Setup 1.0.2.exe found no threats.
 ```
 
-También está analizado en VirusTotal, que lo revisa con muchos antivirus a la vez:
+También está analizado en VirusTotal, que lo revisa con muchos antivirus a la vez. Al 29/12/2026, ninguno detectó amenazas (0 detecciones):
 
 **[Ver el resultado en VirusTotal](https://www.virustotal.com/gui/file/fe949aaf790018b7731173e94c05e523ef055cf65b1ba812a1aff0cc7072bfcf)**
 
