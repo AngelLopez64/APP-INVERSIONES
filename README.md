@@ -48,11 +48,11 @@ El 29/12/2026 se analizó este instalador con Microsoft Defender (firmas 1.469.2
 Scanning Inversiones Setup 1.0.2.exe found no threats.
 ```
 
-También podés comprobarlo por tu cuenta en VirusTotal, que lo revisa con muchos antivirus a la vez:
+También está analizado en VirusTotal, que lo revisa con muchos antivirus a la vez:
 
-1. Entrá a [virustotal.com](https://www.virustotal.com/gui/home/upload).
-2. Subí el instalador que descargaste, sin abrirlo.
-3. Esperá el resultado.
+**[Ver el resultado en VirusTotal](https://www.virustotal.com/gui/file/fe949aaf790018b7731173e94c05e523ef055cf65b1ba812a1aff0cc7072bfcf)**
+
+Si preferís comprobarlo por tu cuenta, subí el instalador que descargaste a [virustotal.com](https://www.virustotal.com/gui/home/upload), sin abrirlo.
 
 Para confirmar que tu descarga es igual al archivo analizado, abrí PowerShell en la carpeta donde está y ejecutá:
 
